@@ -7,6 +7,10 @@
 
 Stream Deck plugin showing live values from YiHuo ETor (Torchlight: Infinite currency tracker).
 
+<p align="center">
+  <img src="docs/preview.png" alt="The six ETor tiles on a Stream Deck" width="417">
+</p>
+
 ## Tiles
 
 | Tile | Shows |
