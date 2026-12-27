@@ -1,0 +1,117 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "UUID": "com.local.etor-tiles",
+  "Name": "ETor Tiles",
+  "Version": "1.0.0.0",
+  "Author": "Local",
+  "Description": "Live values from YiHuo ETor",
+  "Category": "ETor",
+  "CategoryIcon": "imgs/action",
+  "Icon": "imgs/plugin",
+  "SDKVersion": 3,
+  "Software": {
+    "MinimumVersion": "7.1"
+  },
+  "OS": [
+    {
+      "MinimumVersion": "10",
+      "Platform": "windows"
+    }
+  ],
+  "Nodejs": {
+    "Version": "24"
+  },
+  "CodePath": "bin/plugin.js",
+  "Actions": [
+    {
+      "UUID": "com.local.etor-tiles.inventory",
+      "Name": "Inventory Value",
+      "Icon": "imgs/action",
+      "Controllers": [
+        "Keypad"
+      ],
+      "UserTitleEnabled": false,
+      "States": [
+        {
+          "ShowTitle": false,
+          "Image": "imgs/key"
+        }
+      ]
+    },
+    {
+      "UUID": "com.local.etor-tiles.revenue",
+      "Name": "Total Revenue (Net)",
+      "Icon": "imgs/action",
+      "Controllers": [
+        "Keypad"
+      ],
+      "UserTitleEnabled": false,
+      "States": [
+        {
+          "ShowTitle": false,
+          "Image": "imgs/key"
+        }
+      ]
+    },
+    {
+      "UUID": "com.local.etor-tiles.rate",
+      "Name": "Earnings per Hour",
+      "Icon": "imgs/action",
+      "Controllers": [
+        "Keypad"
+      ],
+      "UserTitleEnabled": false,
+      "States": [
+        {
+          "ShowTitle": false,
+          "Image": "imgs/key"
+        }
+      ]
+    },
+    {
+      "UUID": "com.local.etor-tiles.map",
+      "Name": "Map Loot and Cost",
+      "Icon": "imgs/action",
+      "Controllers": [
+        "Keypad"
+      ],
+      "UserTitleEnabled": false,
+      "States": [
+        {
+          "ShowTitle": false,
+          "Image": "imgs/key"
+        }
+      ]
+    },
+    {
+      "UUID": "com.local.etor-tiles.launch",
+      "Name": "Start ETor",
+      "Icon": "imgs/action",
+      "Controllers": [
+        "Keypad"
+      ],
+      "UserTitleEnabled": false,
+      "States": [
+        {
+          "Image": "imgs/key",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "UUID": "com.local.etor-tiles.session",
+      "Name": "Durations and Map Count",
+      "Icon": "imgs/action",
+      "Controllers": [
+        "Keypad"
+      ],
+      "UserTitleEnabled": false,
+      "States": [
+        {
+          "Image": "imgs/key",
+          "ShowTitle": false
+        }
+      ]
+    }
+  ]
+}
