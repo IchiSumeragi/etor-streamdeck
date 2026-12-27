@@ -38,4 +38,6 @@ The icons in the Stream Deck action list are `plugin.png`, `action.png` and `key
 
 ## Disclaimer
 
-The FE artwork is the property of XD Inc. All rights reserved by its owner. This project is not affiliated with, endorsed by, or sponsored by XD Inc. in any way.
+This is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by, or sponsored by XD Inc. in any way.
+
+All game artwork, icons, names, trademarks and other game assets referenced or included here are the property of XD Inc. or their respective owners. All rights reserved by those owners.
