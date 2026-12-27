@@ -30,12 +30,12 @@ ETor must run with `--remote-debugging-port=9333` (the Start ETor tile does this
 
 **Security:** ETor runs as administrator. While the port is open, any program on the PC can control it. Close ETor when you are done.
 
-## Your own currency icon (optional)
+## Currency icon
 
-No game artwork is included. Tiles show "FE" as text unless you add an image.
-
-1. Get a square PNG (about 96x96) that you have the right to use.
-2. Name it `fe.png` and put it in `%APPDATA%\Elgato\StreamDeck\Plugins\com.local.etor-tiles.sdPlugin\imgs\`.
-3. Quit Stream Deck from the tray and open it again.
+The tiles use the FE artwork in `com.local.etor-tiles.sdPlugin/imgs/fe.png`. To use another image, replace that file with a square PNG (about 96x96) in `%APPDATA%\Elgato\StreamDeck\Plugins\com.local.etor-tiles.sdPlugin\imgs\`, then quit Stream Deck from the tray and open it again. Without `fe.png`, tiles show "FE" as text.
 
 The icons in the Stream Deck action list are `plugin.png`, `action.png` and `key.png` (plus their `@2x` versions) in the same folder. Replace them if you like, keeping the names and sizes. Reinstalling the plugin may remove your images.
+
+## Disclaimer
+
+The FE artwork is the property of XD Inc. All rights reserved by its owner. This project is not affiliated with, endorsed by, or sponsored by XD Inc. in any way.
